@@ -14,8 +14,11 @@ Makes one vertical short drama episode (1080×1920, 45–60 s, Egyptian Arabic v
 
 Repo: https://github.com/youssefwael19-cmd/short-drama-egypt
 
-Sample episode: [`episodes/001-senet-el-milad.mp4`](episodes/001-senet-el-milad.mp4) — «سنة الميلاد», 6 scenes, 59.7 s, 1080×1920, script in `stories/episodes.json`.
-Direct link for a phone browser: https://raw.githubusercontent.com/youssefwael19-cmd/short-drama-egypt/main/episodes/001-senet-el-milad.mp4
+Sample episode «سنة الميلاد» — 6 scenes, 59.7 s, 1080×1920, script in `stories/episodes.json`, metadata in `episodes/001-senet-el-milad.json`.
+
+**Watch it on a phone:** https://pomf2.lain.la/f/dlz07b7v.mp4 (MP4, plays inline in Chrome mobile)
+
+The sample MP4 is not committed to this repo yet (the build session could only push text files). The daily Action commits every new `episodes/<id>.mp4` to this repo with its own token, so `https://raw.githubusercontent.com/youssefwael19-cmd/short-drama-egypt/main/episodes/<id>.mp4` will work for future episodes after the first scheduled run.
 
 ## Run it
 
@@ -71,4 +74,5 @@ checkout → install ffmpeg + `edge-tts` → `make_episode.py --story auto` → 
 - The free Pollinations tier returns a small corner mark; every clip starts at zoom ≥ 1.15 and never shows the bottom 6 % of the image, so the mark stays outside the frame.
 - AI images keep the scene style, not exact faces, between shots. Character descriptions are repeated in every prompt to reduce drift.
 - edge-tts uses Microsoft's free read-aloud endpoint; no key, no account, but no uptime guarantee. It sometimes drops the connection; the script retries with a growing wait.
+- The sample MP4 is hosted free on pomf2.lain.la (no account, serves `video/mp4` inline).
 - The sample was made with the story bank; `GROQ_API_KEY` was not set.
