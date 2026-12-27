@@ -1,0 +1,68 @@
+{
+  "episodes": [
+    {
+      "id": "001-senet-el-milad",
+      "title_ar": "سنة الميلاد",
+      "title_en": "Year of Birth",
+      "setting": "مكتبة ومطبعة «الفجر» في شبرا الخيمة، القاهرة. الضهر.",
+      "seed": 4200,
+      "characters": [
+        {"name": "نسمة", "voice": "ar-EG-SalmaNeural", "rate": "+12%", "color": "#FFFFFF"},
+        {"name": "صابر", "voice": "ar-EG-ShakirNeural", "rate": "+8%", "color": "#FFD27A"}
+      ],
+      "scenes": [
+        {
+          "image_prompt": "Bright photorealistic cinematic vertical film still, 9:16. Inside a small print shop in Shubra El-Kheima, Cairo, midday, warm sunlight. A 26-year-old Egyptian woman with dark curly hair tied back, in a light blue denim jacket over a white top, stands at a wooden counter holding a sheet of paper and talking urgently. Across the counter stands a 58-year-old Egyptian man with grey hair, a grey moustache, thin glasses and a beige button-up shirt, listening with a calm face. Two people, both fully visible. Shelves of paper reams and an old photocopier in the background. Sharp focus, warm cinematic color grading.",
+          "lines": [
+            {"who": "نسمة", "text": "محتاجة أعدّل سنة الميلاد... من ٤٧ لـ ٣٧."},
+            {"who": "صابر", "text": "ده تزوير يا آنسة."},
+            {"who": "نسمة", "text": "دي مش أنا... دي أمي."}
+          ]
+        },
+        {
+          "image_prompt": "Photorealistic cinematic vertical film still, 9:16, close-up. Two hands over a wooden shop counter: a 58-year-old man's hands in beige sleeves holding up a printed CV paper with a small portrait photo of a middle-aged woman and blurred unreadable text, while a young woman's hand in a light blue denim sleeve points at the paper. An old printer and shelves of paper reams softly blurred behind. Bright warm daylight, sharp focus.",
+          "lines": [
+            {"who": "صابر", "text": "مها فؤاد... والصورة مش صورتك؟"},
+            {"who": "نسمة", "text": "أبويا مات، وهي بتدوّر على شغل. وكلهم بيقولوا: السن كبير."}
+          ]
+        },
+        {
+          "image_prompt": "Cinematic vertical film still, 9:16. Inside a small old print shop in Cairo, midday. Nesma, a 26-year-old Egyptian woman with dark curly hair tied back, wearing a light blue denim jacket over a white top, leans on the wooden counter toward Saber, a 58-year-old Egyptian man with short grey hair, a grey moustache and thin glasses in a beige button-up shirt, pleading, eyes slightly wet. He stands with arms crossed, listening, thoughtful. Paper reams and an old photocopier behind them, warm sun rays, photorealistic, shallow depth of field, emotional cinematic lighting.",
+          "lines": [
+            {"who": "صابر", "text": "مها فؤاد؟"},
+            {"who": "نسمة", "text": "تعرفها؟"}
+          ]
+        },
+        {
+          "image_prompt": "Cinematic vertical film still, 9:16. Inside an old print shop in Cairo. Close view of Saber, a 58-year-old Egyptian man with grey hair, a grey moustache and thin glasses in a beige button-up shirt, holding a small old printed card showing only a simple orange and red sunrise emblem, no text. He stares at it frozen, recognising it, eyes wide. Nesma, a 26-year-old Egyptian woman with dark curly hair in a light blue denim jacket, watches him from the side, puzzled. Warm dusty sunlight, photorealistic, shallow depth of field, dramatic cinematic mood.",
+          "lines": [
+            {"who": "صابر", "text": "اللوجو ده رسمته مها فؤاد سنة ٢٠٠٣."},
+            {"who": "نسمة", "text": "أمي؟"},
+            {"who": "صابر", "text": "أمك."}
+          ]
+        },
+        {
+          "image_prompt": "Cinematic vertical film still, 9:16. Inside an old print shop in Cairo. Saber, a 58-year-old Egyptian man with grey hair, a grey moustache and thin glasses in a beige button-up shirt, sits at the counter with an old yellowed cardboard folder open in front of him, old design sketches of a simple sunrise emblem spread out, dust floating in a bright sunbeam. He looks down at the sketches with regret. Nesma, a 26-year-old Egyptian woman with dark curly hair in a light blue denim jacket, stands across the counter, angry and hurt. Photorealistic, shallow depth of field, warm cinematic color grading.",
+          "lines": [
+            {"who": "صابر", "text": "وأنا اللي قلت لها تمشي. المطبعة مش شغل لستات."},
+            {"who": "نسمة", "text": "إنت اللي ظلمتها!"},
+            {"who": "صابر", "text": "اديني الورقة."}
+          ]
+        },
+        {
+          "image_prompt": "Bright golden hour, photorealistic cinematic vertical film still, 9:16. Inside a small print shop in Cairo. A 58-year-old Egyptian man with grey hair, a grey moustache, thin glasses and a beige button-up shirt leans over a wooden counter and hands a sheet of paper to a 26-year-old Egyptian woman with dark curly hair tied back, in a light blue denim jacket over a white top. She takes the paper with a surprised warm smile. Two people, both fully visible, shelves of paper reams behind them, warm hopeful light, sharp focus.",
+          "lines": [
+            {"who": "صابر", "text": "سنة الميلاد هتفضل زي ما هي. اللي هيتغير... الوظيفة."},
+            {"who": "صابر", "text": "روحي قولي لها: الفجر عايزة مديرة تصميم. بضعف المرتب."},
+            {"who": "نسمة", "text": "تفتكر هتقبل؟"},
+            {"who": "صابر", "text": "قوليلها: اللي كان غلط... عايزها ترجع تشتغل معاه."}
+          ]
+        }
+      ],
+      "youtube": {
+        "title": "سنة الميلاد | قصة قصيرة مؤثرة",
+        "description": "نسمة طلبت من عم صابر يغيّر سنة الميلاد في الـ CV... لكن الورقة كانت لأمها. قصة قصيرة من شبرا الخيمة."
+      }
+    }
+  ]
+}
