@@ -1,0 +1,22 @@
+name: Import scripts
+on:
+  push:
+    paths: ['.github/script-import/**']
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p script
+          curl -fsSL -o script/10min-drama.md https://pomf2.lain.la/f/lq93h09k.md
+          curl -fsSL -o script/10min-drama-5s.md https://pomf2.lain.la/f/7dkka6jr.md
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git rm -q .github/workflows/script-import.yml
+          git rm -rq .github/script-import
+          git add script
+          git commit -m "Add 10-minute English drama scripts (8 s and 5 s versions)"
+          git push
